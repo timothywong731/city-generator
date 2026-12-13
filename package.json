@@ -1,0 +1,24 @@
+{
+  "name": "city-gen",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Procedural 3D London city block generator — themed city grids from a parameterised model library",
+  "scripts": {
+    "assets": "node scripts/build-assets.mjs",
+    "predev": "node scripts/build-assets.mjs",
+    "dev": "vite",
+    "prebuild": "node scripts/build-assets.mjs",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@gltf-transform/cli": "^4.5.1",
+    "@types/three": "^0.187.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  }
+}

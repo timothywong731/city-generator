@@ -1,0 +1,17 @@
+{
+  "dir": "res://assets/models/street/",
+  "assets": [
+    { "name": "belisha-beacon", "kit_row": 16 },
+    { "name": "bus-stop-flag", "kit_row": 16 },
+    { "name": "pillar-box", "kit_row": 16 },
+    { "name": "sign-20-mph", "kit_row": 16 },
+    { "name": "sign-30-mph", "kit_row": 16 },
+    { "name": "sign-no-entry", "kit_row": 16 },
+    { "name": "sign-one-way", "kit_row": 16 },
+    { "name": "sign-cycle-route", "kit_row": 16 },
+    { "name": "sign-parking", "kit_row": 16 },
+    { "name": "bus-shelter", "lod1": true, "kit_row": 17 },
+    { "name": "cycle-hire-dock", "lod1": true, "kit_row": 17 },
+    { "name": "westminster-lamp", "lod1": true, "kit_row": 17 }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "dir": "res://assets/models/statues/",
+  "assets": [
+    {"name": "nelson", "kit_only": true, "lod1": true, "site": {"e": 530018.74, "n": 180419.57, "h": 55.4, "bearing": 163.3}},
+    {"name": "landseer-lion", "kit_only": true, "lod1": true, "sites": [{"e": 530025.07, "n": 180431.32, "h": 11.0, "bearing": 28.3}, {"e": 530030.49, "n": 180413.24, "h": 11.0, "bearing": 118.3}, {"e": 530012.41, "n": 180407.82, "h": 11.0, "bearing": 208.3}, {"e": 530006.99, "n": 180425.9, "h": 11.0, "bearing": 298.3}]}
+  ]
+}

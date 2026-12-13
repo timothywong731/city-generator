@@ -1,0 +1,8 @@
+{
+  "dir": "res://assets/models/statues/",
+  "assets": [
+    { "name": "victory", "lod1": true },
+    { "name": "queen-victoria", "lod1": true },
+    { "name": "memorial-lion", "lod1": true }
+  ]
+}

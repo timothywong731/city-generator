@@ -1,0 +1,7 @@
+{
+  "dir": "res://assets/models/vehicles/",
+  "assets": [
+    { "name": "cab", "group": "traffic", "kit_only": true, "kit_row": 21, "lod1": true },
+    { "name": "bus", "group": "traffic", "kit_only": true, "kit_row": 21, "lod1": true }
+  ]
+}

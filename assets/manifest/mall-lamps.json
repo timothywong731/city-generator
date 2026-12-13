@@ -1,0 +1,6 @@
+{
+  "dir": "res://assets/models/urban/",
+  "assets": [
+    { "name": "mall-crown-lamp", "lod1": true, "kit_row": 1 }
+  ]
+}

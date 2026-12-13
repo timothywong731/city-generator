@@ -1,0 +1,17 @@
+{
+  "dir": "res://assets/models/pedestrians/",
+  "assets": [
+    { "name": "pedestrian-commuter", "group": "pedestrian", "kit_only": true, "kit_row": 22 },
+    { "name": "pedestrian-student", "group": "pedestrian", "kit_only": true, "kit_row": 22 },
+    { "name": "pedestrian-shopper", "group": "pedestrian", "kit_only": true, "kit_row": 22 },
+    { "name": "pedestrian-tourist", "group": "pedestrian", "kit_only": true, "kit_row": 22 },
+    { "name": "pedestrian-officer", "group": "pedestrian", "kit_only": true, "kit_row": 22 },
+    { "name": "pedestrian-walker", "group": "pedestrian", "kit_only": true, "kit_row": 22 },
+    { "name": "pedestrian-elder", "group": "pedestrian", "kit_only": true, "kit_row": 22 },
+    { "name": "pedestrian-artist", "group": "pedestrian", "kit_only": true, "kit_row": 22 },
+    { "name": "pedestrian-runner", "group": "pedestrian", "kit_only": true, "kit_row": 22 },
+    { "name": "pedestrian-visitor", "group": "pedestrian", "kit_only": true, "kit_row": 22 },
+    { "name": "pedestrian-child-a", "group": "pedestrian-child", "kit_only": true, "kit_row": 22 },
+    { "name": "pedestrian-child-b", "group": "pedestrian-child", "kit_only": true, "kit_row": 22 }
+  ]
+}

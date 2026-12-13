@@ -1,0 +1,27 @@
+{
+  "dir": "res://assets/models/urban/",
+  "note": "tools/assets/trees.py: seven species, three variants each (TreeSizing.Model picks one by a position hash; group = species). A variant shares its species' far LOD (far), so a tile's far trees batch by species; the blossoming cherry keeps its own. The scene is summer: TreeSizing.Model never places the blossoming cherry (group cherry-blossom, a spring look for the kit view: kit_only, so a ride never loads it). Loaded by WorldKit.Trees in both worlds.",
+  "assets": [
+    { "name": "tree-london-plane-0", "group": "london-plane", "lod1": true, "kit_row": 4 },
+    { "name": "tree-london-plane-1", "group": "london-plane", "far": "tree-london-plane-0-lod1", "kit_row": 4 },
+    { "name": "tree-london-plane-2", "group": "london-plane", "far": "tree-london-plane-0-lod1", "kit_row": 4 },
+    { "name": "tree-lime-0", "group": "lime", "lod1": true, "kit_row": 7 },
+    { "name": "tree-lime-1", "group": "lime", "far": "tree-lime-0-lod1", "kit_row": 7 },
+    { "name": "tree-lime-2", "group": "lime", "far": "tree-lime-0-lod1", "kit_row": 7 },
+    { "name": "tree-horse-chestnut-0", "group": "horse-chestnut", "lod1": true, "kit_row": 10 },
+    { "name": "tree-horse-chestnut-1", "group": "horse-chestnut", "far": "tree-horse-chestnut-0-lod1", "kit_row": 10 },
+    { "name": "tree-horse-chestnut-2", "group": "horse-chestnut", "far": "tree-horse-chestnut-0-lod1", "kit_row": 10 },
+    { "name": "tree-oak-0", "group": "oak", "lod1": true, "kit_row": 11 },
+    { "name": "tree-oak-1", "group": "oak", "far": "tree-oak-0-lod1", "kit_row": 11 },
+    { "name": "tree-oak-2", "group": "oak", "far": "tree-oak-0-lod1", "kit_row": 11 },
+    { "name": "tree-lombardy-poplar-0", "group": "lombardy-poplar", "lod1": true, "kit_row": 12 },
+    { "name": "tree-lombardy-poplar-1", "group": "lombardy-poplar", "far": "tree-lombardy-poplar-0-lod1", "kit_row": 12 },
+    { "name": "tree-lombardy-poplar-2", "group": "lombardy-poplar", "far": "tree-lombardy-poplar-0-lod1", "kit_row": 12 },
+    { "name": "tree-cherry-0", "group": "cherry", "lod1": true, "kit_row": 13 },
+    { "name": "tree-cherry-1", "group": "cherry", "far": "tree-cherry-0-lod1", "kit_row": 13 },
+    { "name": "tree-cherry-2", "group": "cherry-blossom", "kit_only": true, "lod1": true, "kit_row": 13 },
+    { "name": "tree-copper-beech-0", "group": "copper-beech", "lod1": true, "kit_row": 14 },
+    { "name": "tree-copper-beech-1", "group": "copper-beech", "far": "tree-copper-beech-0-lod1", "kit_row": 14 },
+    { "name": "tree-copper-beech-2", "group": "copper-beech", "far": "tree-copper-beech-0-lod1", "kit_row": 14 }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "dir": "res://assets/models/urban/",
+  "assets": [
+    { "name": "shopfront-planter", "lod1": true, "kit_row": 18 },
+    { "name": "hanging-baskets", "lod1": true, "kit_row": 18 },
+    { "name": "drinking-fountain", "lod1": true, "kit_row": 18 },
+    { "name": "pay-and-display", "lod1": true, "kit_row": 18 },
+    { "name": "k2-kiosk", "lod1": true, "kit_row": 18 },
+    { "name": "park-kiosk", "lod1": true, "kit_row": 19 },
+    { "name": "park-hut", "lod1": true, "kit_row": 19 },
+    { "name": "cabmen-shelter", "lod1": true, "kit_row": 19 },
+    { "name": "park-fountain", "lod1": true, "kit_row": 19 },
+    { "name": "park-pavilion", "lod1": true, "kit_row": 20 },
+    { "name": "bandstand", "lod1": true, "kit_row": 20 }
+  ]
+}

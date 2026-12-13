@@ -1,0 +1,29 @@
+{
+ "dir": "res://assets/models/landmarks/",
+ "park": {"e0": 527250.0, "n0": 182000.0, "e1": 528950.0, "n1": 183700.0},
+ "assets": [
+  {"name": "cumberland-terrace", "kit_only": true, "batch": "east", "replaces": ["osm-26709978", "osm-26710186", "osm-26710189", "osm-211683015"], "site": {"e": 528695.7, "n": 183094.5, "h": 0, "bearing": 180}},
+  {"name": "chester-terrace", "kit_only": true, "batch": "east", "replaces": ["osm-26709927", "osm-211683014", "osm-211683761", "osm-1393247041"], "site": {"e": 528754.4, "n": 182758.1, "h": 0, "bearing": 180}},
+  {"name": "cambridge-terrace", "kit_only": true, "batch": "east", "replaces": ["osm-634233417", "osm-634233418", "osm-634233419", "osm-634233420", "osm-634233421", "osm-634233422", "osm-634233423"], "site": {"e": 528761.6, "n": 182560.6, "h": 0, "bearing": 180}},
+  {"name": "gloucester-gate", "kit_only": true, "batch": "east", "replaces": ["osm-211497181"], "site": {"e": 528603.4, "n": 183378.1, "h": 0, "bearing": 180}},
+  {"name": "park-crescent-west", "kit_only": true, "batch": "south", "replaces": ["osm-80888194", "osm-191755837", "osm-191755887"], "site": {"e": 528632.3, "n": 182056.9, "h": 0, "bearing": 180}},
+  {"name": "park-crescent-east", "kit_only": true, "batch": "south", "replaces": ["osm-107176545"], "site": {"e": 528786.1, "n": 182104.5, "h": 0, "bearing": 180}},
+  {"name": "park-square-west", "kit_only": true, "batch": "south", "replaces": ["osm-683993576", "osm-683993577", "osm-683993578", "osm-683993579", "osm-683993580", "osm-683993581", "osm-683993582", "osm-683993583", "osm-683993584", "osm-683993585", "osm-683993586"], "site": {"e": 528546.8, "n": 182201.9, "h": 0, "bearing": 180}},
+  {"name": "park-square-east", "kit_only": true, "batch": "south", "replaces": ["osm-672994211", "osm-673507805", "osm-673507806", "osm-673507807", "osm-673507808", "osm-673507809", "osm-673507810"], "site": {"e": 528770.1, "n": 182273.2, "h": 0, "bearing": 180}},
+  {"name": "st-andrews-place", "kit_only": true, "batch": "south", "replaces": ["osm-672994220", "osm-672994222", "osm-672994223", "osm-672994224", "osm-672994225", "osm-672994226", "osm-672994227", "osm-672994228"], "site": {"e": 528780.6, "n": 182327.0, "h": 0, "bearing": 180}},
+  {"name": "ulster-terrace", "kit_only": true, "batch": "south", "replaces": ["osm-502371367"], "site": {"e": 528514.6, "n": 182244.6, "h": 0, "bearing": 180}},
+  {"name": "york-terrace-east", "kit_only": true, "batch": "south", "replaces": ["osm-226881884"], "site": {"e": 528324.5, "n": 182176.7, "h": 0, "bearing": 180}},
+  {"name": "doric-villa", "kit_only": true, "batch": "south", "replaces": ["osm-226881887", "osm-875242362"], "site": {"e": 528411.3, "n": 182203.3, "h": 0, "bearing": 180}},
+  {"name": "york-terrace-east-21-22", "kit_only": true, "batch": "south", "replaces": ["osm-684220962"], "site": {"e": 528452.1, "n": 182215.2, "h": 0, "bearing": 180}},
+  {"name": "york-terrace-west", "kit_only": true, "batch": "west", "replaces": ["osm-538733627", "osm-684695069", "osm-684695070", "osm-684695072"], "site": {"e": 528150.7, "n": 182125.9, "h": 0, "bearing": 180}},
+  {"name": "cornwall-terrace", "kit_only": true, "batch": "west", "replaces": ["osm-438285386"], "site": {"e": 527981.0, "n": 182151.7, "h": 0, "bearing": 180}},
+  {"name": "clarence-terrace", "kit_only": true, "batch": "west", "replaces": ["osm-684901993"], "site": {"e": 527788.3, "n": 182283.8, "h": 0, "bearing": 180}},
+  {"name": "sussex-place", "kit_only": true, "batch": "west", "replaces": ["osm-8076186"], "site": {"e": 527690.1, "n": 182408.2, "h": 0, "bearing": 180}},
+  {"name": "hanover-terrace", "kit_only": true, "batch": "west", "replaces": ["osm-684940107"], "site": {"e": 527532.1, "n": 182578.4, "h": 0, "bearing": 180}},
+  {"name": "clarence-gate-lodge", "kit_only": true, "batch": "west", "replaces": ["osm-684901994"], "site": {"e": 527822.3, "n": 182239.5, "h": 0, "bearing": 180}},
+  {"name": "hanover-gate-lodge", "kit_only": true, "batch": "west", "replaces": ["osm-684995188"], "site": {"e": 527357.7, "n": 182646.0, "h": 0, "bearing": 180}},
+  {"name": "gloucester-gate-lodge", "kit_only": true, "batch": "east", "replaces": ["osm-129375938", "osm-211496378", "osm-211496377"], "site": {"e": 528546.8, "n": 183474.3, "h": 0, "bearing": 180}},
+  {"name": "park-square-garden-office", "kit_only": true, "batch": "south", "replaces": ["osm-129373081"], "site": {"e": 528712.4, "n": 182305.9, "h": 0, "bearing": 180}},
+  {"name": "regents-gate-pier", "kit_only": true}
+ ]
+}

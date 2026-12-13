@@ -1,0 +1,15 @@
+{
+  "dir": "res://assets/models/urban/",
+  "note": "tools/assets/understorey.py: clipped hedges, flower beds and grass tufts. Planting picks from each group by index (keep the order). Loaded by Planting.Load in both worlds.",
+  "assets": [
+    { "name": "hedge-0", "group": "hedge", "kit_row": 15 },
+    { "name": "hedge-1", "group": "hedge", "kit_row": 15 },
+    { "name": "flowerbed-red", "group": "flowerbed", "kit_row": 15 },
+    { "name": "flowerbed-pink", "group": "flowerbed", "kit_row": 15 },
+    { "name": "flowerbed-yellow", "group": "flowerbed", "kit_row": 15 },
+    { "name": "flowerbed-purple", "group": "flowerbed", "kit_row": 15 },
+    { "name": "grass-tuft-0", "group": "grass-tuft", "kit_row": 15 },
+    { "name": "grass-tuft-1", "group": "grass-tuft", "kit_row": 15 },
+    { "name": "grass-tuft-2", "group": "grass-tuft", "kit_row": 15 }
+  ]
+}

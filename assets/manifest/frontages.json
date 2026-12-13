@@ -1,0 +1,936 @@
+{
+ "dir": "res://assets/models/frontages/",
+ "families": [
+  {
+   "bay": "WestHouse",
+   "width": 6.6,
+   "files": [
+    {
+     "file": "acton-gable",
+     "height": 8.06,
+     "sign_base": 8,
+     "roof": "gable",
+     "storeys": 2,
+     "eaves": 6.52
+    },
+    {
+     "file": "acton-pair",
+     "height": 8.06,
+     "sign_base": 8,
+     "roof": "gable",
+     "storeys": 2,
+     "eaves": 6.52
+    },
+    {
+     "file": "ealing-villa",
+     "height": 10.84,
+     "sign_base": 8,
+     "roof": "parapet",
+     "storeys": 3,
+     "eaves": 9.78
+    },
+    {
+     "file": "holland-stucco",
+     "height": 14.08,
+     "sign_base": 8,
+     "roof": "parapet",
+     "storeys": 4,
+     "eaves": 13.04
+    }
+   ]
+  },
+  {
+   "bay": "Parade",
+   "width": 5.1,
+   "files": [
+    {
+     "file": "bush-parade",
+     "height": 4.32,
+     "sign_base": 8,
+     "roof": "flat",
+     "storeys": 1,
+     "eaves": 4.32
+    },
+    {
+     "file": "vale-parade",
+     "height": 4.32,
+     "sign_base": 16,
+     "roof": "flat",
+     "storeys": 1,
+     "eaves": 4.32
+    },
+    {
+     "file": "holland-parade",
+     "height": 4.32,
+     "sign_base": 48,
+     "roof": "flat",
+     "storeys": 1,
+     "eaves": 4.32
+    },
+    {
+     "file": "gate-parade",
+     "height": 4.32,
+     "sign_base": 32,
+     "roof": "flat",
+     "storeys": 1,
+     "eaves": 4.32
+    }
+   ]
+  },
+  {
+   "bay": "BrickShop",
+   "width": 4.5,
+   "files": [
+    {
+     "file": "baker-tiled-public-house",
+     "height": 16.26,
+     "sign_base": 0,
+     "roof": "parapet",
+     "storeys": 4,
+     "eaves": 15.2
+    },
+    {
+     "file": "baker-cafe-terrace",
+     "height": 16.26,
+     "sign_base": 8,
+     "roof": "parapet",
+     "storeys": 4,
+     "eaves": 15.2
+    },
+    {
+     "file": "baker-brick",
+     "height": 16.23,
+     "sign_base": 56,
+     "roof": "mansard",
+     "storeys": 5,
+     "eaves": 13.93
+    },
+    {
+     "file": "baker-cream-bakery",
+     "height": 17.5,
+     "sign_base": 8,
+     "roof": "mansard",
+     "storeys": 5,
+     "eaves": 15.2
+    }
+   ]
+  },
+  {
+   "bay": "StoneArch",
+   "width": 5.2,
+   "files": [
+    {
+     "file": "marylebone-venetian",
+     "height": 18.44,
+     "sign_base": 32,
+     "roof": "parapet",
+     "storeys": 5,
+     "eaves": 17.4
+    },
+    {
+     "file": "marylebone-brasserie",
+     "height": 18.44,
+     "sign_base": 16,
+     "roof": "parapet",
+     "storeys": 5,
+     "eaves": 17.4
+    },
+    {
+     "file": "baker-arch",
+     "height": 18.05,
+     "sign_base": 32,
+     "roof": "mansard",
+     "storeys": 5,
+     "eaves": 15.75
+    },
+    {
+     "file": "portman-restaurant",
+     "height": 19.7,
+     "sign_base": 16,
+     "roof": "mansard",
+     "storeys": 6,
+     "eaves": 17.4
+    }
+   ]
+  },
+  {
+   "bay": "DepartmentStore",
+   "width": 6.6,
+   "files": [
+    {
+     "file": "orchard-stone",
+     "height": 23.04,
+     "sign_base": 32,
+     "roof": "parapet",
+     "storeys": 5,
+     "eaves": 22.0
+    },
+    {
+     "file": "oxford-beaux-arts",
+     "height": 23.04,
+     "sign_base": 40,
+     "roof": "parapet",
+     "storeys": 5,
+     "eaves": 22.0
+    },
+    {
+     "file": "oxford-strand-dining",
+     "height": 24.3,
+     "sign_base": 16,
+     "roof": "mansard",
+     "storeys": 6,
+     "eaves": 22.0
+    },
+    {
+     "file": "oxford-silk-emporium",
+     "height": 24.3,
+     "sign_base": 32,
+     "roof": "mansard",
+     "storeys": 6,
+     "eaves": 22.0
+    }
+   ]
+  },
+  {
+   "bay": "BrickRetail",
+   "width": 5.25,
+   "files": [
+    {
+     "file": "oxford-polychrome-brick",
+     "height": 23.26,
+     "sign_base": 40,
+     "roof": "parapet",
+     "storeys": 6,
+     "eaves": 22.2
+    },
+    {
+     "file": "oxford-terracotta-grill",
+     "height": 23.26,
+     "sign_base": 16,
+     "roof": "parapet",
+     "storeys": 6,
+     "eaves": 22.2
+    },
+    {
+     "file": "oxford-brick",
+     "height": 23.02,
+     "sign_base": 32,
+     "roof": "mansard",
+     "storeys": 6,
+     "eaves": 20.72
+    },
+    {
+     "file": "oxford-books-arcade",
+     "height": 24.5,
+     "sign_base": 40,
+     "roof": "mansard",
+     "storeys": 7,
+     "eaves": 22.2
+    }
+   ]
+  },
+  {
+   "bay": "CurtainWall",
+   "width": 5.0,
+   "files": [
+    {
+     "file": "oxford-glass",
+     "height": 25.9,
+     "sign_base": 32,
+     "roof": "flat",
+     "storeys": 7,
+     "eaves": 25.9
+    },
+    {
+     "file": "oxford-smoked-glass",
+     "height": 25.9,
+     "sign_base": 32,
+     "roof": "flat",
+     "storeys": 7,
+     "eaves": 25.9
+    },
+    {
+     "file": "oxford-modern-plate-glass",
+     "height": 25.9,
+     "sign_base": 8,
+     "roof": "flat",
+     "storeys": 7,
+     "eaves": 25.9
+    },
+    {
+     "file": "oxford-modernes-fin",
+     "height": 25.9,
+     "sign_base": 32,
+     "roof": "flat",
+     "storeys": 7,
+     "eaves": 25.9
+    }
+   ]
+  },
+  {
+   "bay": "Townhouse",
+   "width": 7.2,
+   "files": [
+    {
+     "file": "marylebone-terrace",
+     "height": 14.08,
+     "sign_base": 0,
+     "roof": "parapet",
+     "storeys": 4,
+     "eaves": 13.02
+    },
+    {
+     "file": "marylebone-home-oriel",
+     "height": 14.36,
+     "sign_base": 0,
+     "roof": "parapet",
+     "storeys": 4,
+     "eaves": 13.3
+    },
+    {
+     "file": "marylebone-stock-terrace",
+     "height": 15.6,
+     "sign_base": 0,
+     "roof": "mansard",
+     "storeys": 5,
+     "eaves": 13.3
+    },
+    {
+     "file": "marylebone-terrace-fanlight",
+     "height": 15.6,
+     "sign_base": 0,
+     "roof": "mansard",
+     "storeys": 5,
+     "eaves": 13.3
+    }
+   ]
+  },
+  {
+   "bay": "NarrowTownhouse",
+   "width": 4.42,
+   "files": [
+    {
+     "file": "marylebone-narrow-terrace",
+     "height": 14.08,
+     "sign_base": 0,
+     "roof": "parapet",
+     "storeys": 4,
+     "eaves": 13.02
+    },
+    {
+     "file": "marylebone-narrow-home-oriel",
+     "height": 14.36,
+     "sign_base": 0,
+     "roof": "parapet",
+     "storeys": 4,
+     "eaves": 13.3
+    },
+    {
+     "file": "marylebone-narrow-stock-terrace",
+     "height": 15.6,
+     "sign_base": 0,
+     "roof": "mansard",
+     "storeys": 5,
+     "eaves": 13.3
+    },
+    {
+     "file": "marylebone-narrow-fanlight",
+     "height": 15.6,
+     "sign_base": 0,
+     "roof": "mansard",
+     "storeys": 5,
+     "eaves": 13.3
+    }
+   ]
+  },
+  {
+   "bay": "IonicStore",
+   "width": 7.381,
+   "files": [
+    {
+     "file": "oxford-ionic-store",
+     "height": 25.14,
+     "sign_base": 32,
+     "roof": "parapet",
+     "storeys": 5,
+     "eaves": 24.1
+    }
+   ]
+  },
+  {
+   "bay": "OrielTerrace",
+   "width": 4.9,
+   "files": [
+    {
+     "file": "baker-red-oriel",
+     "height": 16.71,
+     "sign_base": 48,
+     "roof": "parapet",
+     "storeys": 4,
+     "eaves": 15.65
+    },
+    {
+     "file": "baker-florist-lantern",
+     "height": 16.71,
+     "sign_base": 48,
+     "roof": "parapet",
+     "storeys": 4,
+     "eaves": 15.65
+    },
+    {
+     "file": "baker-bay",
+     "height": 16.49,
+     "sign_base": 40,
+     "roof": "mansard",
+     "storeys": 5,
+     "eaves": 14.19
+    },
+    {
+     "file": "baker-coffee-oriel",
+     "height": 17.95,
+     "sign_base": 8,
+     "roof": "mansard",
+     "storeys": 5,
+     "eaves": 15.65
+    }
+   ]
+  },
+  {
+   "bay": "BalconyRetail",
+   "width": 6.1,
+   "files": [
+    {
+     "file": "oxford-arcade",
+     "height": 22.79,
+     "sign_base": 32,
+     "roof": "parapet",
+     "storeys": 5,
+     "eaves": 21.75
+    },
+    {
+     "file": "oxford-iron-balconies",
+     "height": 22.84,
+     "sign_base": 40,
+     "roof": "parapet",
+     "storeys": 5,
+     "eaves": 21.8
+    },
+    {
+     "file": "oxford-balcony-tea-room",
+     "height": 24.1,
+     "sign_base": 24,
+     "roof": "mansard",
+     "storeys": 6,
+     "eaves": 21.8
+    },
+    {
+     "file": "oxford-stone-market",
+     "height": 24.1,
+     "sign_base": 56,
+     "roof": "mansard",
+     "storeys": 6,
+     "eaves": 21.8
+    }
+   ]
+  },
+  {
+   "bay": "NashTerrace",
+   "width": 4.65,
+   "files": [
+    {
+     "file": "nash-terrace",
+     "height": 16.67,
+     "sign_base": 0,
+     "roof": "parapet",
+     "storeys": 4,
+     "eaves": 15.63
+    },
+    {
+     "file": "regents-stucco-pediment",
+     "height": 16.74,
+     "sign_base": 0,
+     "roof": "parapet",
+     "storeys": 4,
+     "eaves": 15.7
+    },
+    {
+     "file": "regents-paired-terrace",
+     "height": 18.0,
+     "sign_base": 0,
+     "roof": "mansard",
+     "storeys": 5,
+     "eaves": 15.7
+    },
+    {
+     "file": "regents-arched-terrace",
+     "height": 18.0,
+     "sign_base": 0,
+     "roof": "mansard",
+     "storeys": 5,
+     "eaves": 15.7
+    }
+   ]
+  },
+  {
+   "bay": "ParkMansion",
+   "width": 5.3,
+   "files": [
+    {
+     "file": "park-lane-hotel-entry",
+     "height": 20.44,
+     "sign_base": 0,
+     "roof": "parapet",
+     "storeys": 5,
+     "eaves": 19.4
+    },
+    {
+     "file": "park-lane-terrace-flower",
+     "height": 20.46,
+     "sign_base": 0,
+     "roof": "parapet",
+     "storeys": 5,
+     "eaves": 19.4
+    },
+    {
+     "file": "park-mansion",
+     "height": 18.35,
+     "sign_base": 0,
+     "roof": "mansard",
+     "storeys": 5,
+     "eaves": 15.55
+    },
+    {
+     "file": "park-lane-oriel",
+     "height": 21.7,
+     "sign_base": 0,
+     "roof": "mansard",
+     "storeys": 6,
+     "eaves": 19.4
+    }
+   ]
+  },
+  {
+   "bay": "CarltonTerrace",
+   "width": 5.25,
+   "files": [
+    {
+     "file": "carlton-terrace",
+     "height": 23.12,
+     "sign_base": 0,
+     "roof": "parapet",
+     "storeys": 4,
+     "eaves": 22.08
+    },
+    {
+     "file": "carlton-parapet-balconies",
+     "height": 23.34,
+     "sign_base": 0,
+     "roof": "parapet",
+     "storeys": 4,
+     "eaves": 22.3
+    },
+    {
+     "file": "carlton-ionic",
+     "height": 24.6,
+     "sign_base": 0,
+     "roof": "mansard",
+     "storeys": 5,
+     "eaves": 22.3
+    },
+    {
+     "file": "carlton-classical-arches",
+     "height": 24.6,
+     "sign_base": 0,
+     "roof": "mansard",
+     "storeys": 5,
+     "eaves": 22.3
+    }
+   ]
+  },
+  {
+   "bay": "CarltonPavilion",
+   "width": 5.25,
+   "files": [
+    {
+     "file": "carlton-pavilion",
+     "height": 22.3,
+     "sign_base": 0,
+     "roof": "gable",
+     "storeys": 4,
+     "eaves": 22.3
+    },
+    {
+     "file": "carlton-ornate-gable",
+     "height": 22.3,
+     "sign_base": 0,
+     "roof": "gable",
+     "storeys": 4,
+     "eaves": 22.3
+    },
+    {
+     "file": "carlton-arched-pavilion",
+     "height": 22.3,
+     "sign_base": 0,
+     "roof": "gable",
+     "storeys": 4,
+     "eaves": 22.3
+    },
+    {
+     "file": "carlton-slate-pavilion",
+     "height": 24.6,
+     "sign_base": 0,
+     "roof": "mansard",
+     "storeys": 5,
+     "eaves": 22.3
+    }
+   ]
+  },
+  {
+   "bay": "AdmiraltyOffice",
+   "width": 6.0,
+   "files": [
+    {
+     "file": "whitehall-red-civic",
+     "height": 21.26,
+     "sign_base": 0,
+     "roof": "parapet",
+     "storeys": 5,
+     "eaves": 20.2
+    },
+    {
+     "file": "whitehall-terracotta-office",
+     "height": 21.26,
+     "sign_base": 0,
+     "roof": "parapet",
+     "storeys": 5,
+     "eaves": 20.2
+    },
+    {
+     "file": "admiralty-office",
+     "height": 19.96,
+     "sign_base": 0,
+     "roof": "mansard",
+     "storeys": 5,
+     "eaves": 17.66
+    },
+    {
+     "file": "whitehall-banded-office",
+     "height": 22.5,
+     "sign_base": 0,
+     "roof": "mansard",
+     "storeys": 6,
+     "eaves": 20.2
+    }
+   ]
+  },
+  {
+   "bay": "Mews",
+   "width": 4.35,
+   "files": [
+    {
+     "file": "london-mews",
+     "height": 7.4,
+     "sign_base": 0,
+     "roof": "flat",
+     "storeys": 2,
+     "eaves": 7.4
+    },
+    {
+     "file": "mews-coach-doors",
+     "height": 7.4,
+     "sign_base": 0,
+     "roof": "flat",
+     "storeys": 2,
+     "eaves": 7.4
+    },
+    {
+     "file": "mews-studio-fanlight",
+     "height": 7.4,
+     "sign_base": 0,
+     "roof": "gable",
+     "storeys": 2,
+     "eaves": 7.4
+    },
+    {
+     "file": "mews-brick-coach-house",
+     "height": 9.7,
+     "sign_base": 0,
+     "roof": "mansard",
+     "storeys": 3,
+     "eaves": 7.4
+    }
+   ]
+  },
+  {
+   "bay": "TudorCourt",
+   "width": 4.6,
+   "files": [
+    {
+     "file": "tudor-court",
+     "height": 13.25,
+     "sign_base": 0,
+     "roof": "flat",
+     "storeys": 3,
+     "eaves": 13.25
+    },
+    {
+     "file": "tudor-gabled-court",
+     "height": 13.25,
+     "sign_base": 0,
+     "roof": "gable",
+     "storeys": 3,
+     "eaves": 13.25
+    },
+    {
+     "file": "tudor-stone-mullions",
+     "height": 14.31,
+     "sign_base": 0,
+     "roof": "parapet",
+     "storeys": 3,
+     "eaves": 13.25
+    },
+    {
+     "file": "tudor-gabled-oriel",
+     "height": 13.25,
+     "sign_base": 0,
+     "roof": "gable",
+     "storeys": 3,
+     "eaves": 13.25
+    }
+   ]
+  },
+  {
+   "bay": "StockGrocer",
+   "width": 5.15,
+   "files": [
+    {
+     "file": "marylebone-greengrocer",
+     "height": 17.96,
+     "sign_base": 56,
+     "roof": "parapet",
+     "storeys": 4,
+     "eaves": 16.9
+    },
+    {
+     "file": "marylebone-flower-rooms",
+     "height": 17.96,
+     "sign_base": 48,
+     "roof": "parapet",
+     "storeys": 4,
+     "eaves": 16.9
+    },
+    {
+     "file": "stock-grocer",
+     "height": 15.33,
+     "sign_base": 56,
+     "roof": "mansard",
+     "storeys": 4,
+     "eaves": 12.43
+    },
+    {
+     "file": "marylebone-florist",
+     "height": 19.2,
+     "sign_base": 48,
+     "roof": "mansard",
+     "storeys": 5,
+     "eaves": 16.9
+    }
+   ]
+  },
+  {
+   "bay": "EdwardianBay",
+   "width": 5.32,
+   "files": [
+    {
+     "file": "edwardian-bay",
+     "height": 16.49,
+     "sign_base": 0,
+     "roof": "parapet",
+     "storeys": 4,
+     "eaves": 15.43
+    },
+    {
+     "file": "edwardian-double-bay",
+     "height": 15.85,
+     "sign_base": 0,
+     "roof": "gable",
+     "storeys": 4,
+     "eaves": 15.85
+    },
+    {
+     "file": "edwardian-fanlight-terrace",
+     "height": 18.15,
+     "sign_base": 0,
+     "roof": "mansard",
+     "storeys": 5,
+     "eaves": 15.85
+    },
+    {
+     "file": "edwardian-stone-oriel",
+     "height": 18.15,
+     "sign_base": 0,
+     "roof": "mansard",
+     "storeys": 5,
+     "eaves": 15.85
+    }
+   ]
+  },
+  {
+   "bay": "TerracottaRetail",
+   "width": 6.48,
+   "files": [
+    {
+     "file": "terracotta-retail",
+     "height": 23.1,
+     "sign_base": 40,
+     "roof": "parapet",
+     "storeys": 6,
+     "eaves": 22.04
+    },
+    {
+     "file": "oxford-green-faience",
+     "height": 23.3,
+     "sign_base": 8,
+     "roof": "parapet",
+     "storeys": 6,
+     "eaves": 22.26
+    },
+    {
+     "file": "oxford-cream-tile-tearoom",
+     "height": 24.56,
+     "sign_base": 24,
+     "roof": "mansard",
+     "storeys": 7,
+     "eaves": 22.26
+    },
+    {
+     "file": "oxford-oxblood-tavern",
+     "height": 24.56,
+     "sign_base": 0,
+     "roof": "mansard",
+     "storeys": 7,
+     "eaves": 22.26
+    }
+   ]
+  },
+  {
+   "bay": "MansionHotel",
+   "width": 6.0,
+   "files": [
+    {
+     "file": "portland-hotel",
+     "height": 28.99,
+     "sign_base": 32,
+     "roof": "parapet",
+     "storeys": 8,
+     "eaves": 27.95
+    },
+    {
+     "file": "portland-hotel-entrance",
+     "height": 28.99,
+     "sign_base": 32,
+     "roof": "parapet",
+     "storeys": 8,
+     "eaves": 27.95
+    },
+    {
+     "file": "portland-hotel-mansard",
+     "height": 28.28,
+     "sign_base": 32,
+     "roof": "mansard",
+     "storeys": 8,
+     "eaves": 25.48
+    },
+    {
+     "file": "portland-hotel-entrance-mansard",
+     "height": 28.28,
+     "sign_base": 32,
+     "roof": "mansard",
+     "storeys": 8,
+     "eaves": 25.48
+    }
+   ]
+  },
+  {
+   "bay": "MansionBlock",
+   "width": 6.4,
+   "files": [
+    {
+     "file": "marylebone-mansion",
+     "height": 24.94,
+     "sign_base": 0,
+     "roof": "parapet",
+     "storeys": 7,
+     "eaves": 23.88
+    },
+    {
+     "file": "marylebone-mansion-gable",
+     "height": 24.94,
+     "sign_base": 0,
+     "roof": "gable",
+     "storeys": 7,
+     "eaves": 24.94
+    },
+    {
+     "file": "marylebone-mansion-mansard",
+     "height": 26.18,
+     "sign_base": 0,
+     "roof": "mansard",
+     "storeys": 8,
+     "eaves": 23.88
+    },
+    {
+     "file": "marylebone-mansion-arched",
+     "height": 26.18,
+     "sign_base": 0,
+     "roof": "mansard",
+     "storeys": 8,
+     "eaves": 23.88
+    }
+   ]
+  },
+  {
+   "bay": "LowShop",
+   "width": 5.0,
+   "files": [
+    {
+     "file": "low-shop-parade",
+     "height": 8.29,
+     "sign_base": 8,
+     "roof": "parapet",
+     "storeys": 2,
+     "eaves": 7.23
+    },
+    {
+     "file": "low-shop-stucco",
+     "height": 8.27,
+     "sign_base": 32,
+     "roof": "parapet",
+     "storeys": 2,
+     "eaves": 7.23
+    },
+    {
+     "file": "low-shop-mansard",
+     "height": 9.53,
+     "sign_base": 56,
+     "roof": "mansard",
+     "storeys": 3,
+     "eaves": 7.23
+    },
+    {
+     "file": "low-shop-red-mansard",
+     "height": 9.53,
+     "sign_base": 40,
+     "roof": "mansard",
+     "storeys": 3,
+     "eaves": 7.23
+    }
+   ]
+  }
+ ],
+ "turret": {
+  "file": "lead-dome-turret",
+  "height": 7.3,
+  "reach": 2.428
+ }
+}

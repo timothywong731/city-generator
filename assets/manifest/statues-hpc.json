@@ -1,0 +1,9 @@
+{
+ "dir": "res://assets/models/statues/",
+ "assets": [
+  { "name": "wellington-quadriga", "kit_only": true, "lod1": true,
+    "site": { "e": 528445.05, "n": 179799.05, "h": 33.88, "bearing": 270.44, "scale": 0.82 } },
+  { "name": "achilles", "kit_only": true, "lod1": true,
+    "site": { "e": 528307.0, "n": 180014.0, "h": 24.5, "bearing": 172.35 } }
+ ]
+}
