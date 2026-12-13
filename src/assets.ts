@@ -5,6 +5,7 @@
 
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
+import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
 
 export type CategoryIndex = Record<string, string[]>;
 
@@ -28,7 +29,11 @@ export class AssetManager {
   totalFailed = 0;
   onProgress: (() => void) | null = null;
 
-  constructor(private baseUrl: string) {}
+  constructor(private baseUrl: string) {
+    // All shipped GLBs are meshopt-compressed; GLTFLoader refuses to decode
+    // them until a decoder is registered.
+    this.loader.setMeshoptDecoder(MeshoptDecoder);
+  }
 
   isCached(category: string, name: string): boolean {
     return this.cache.has(`${category}/${name}`);
