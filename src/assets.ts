@@ -101,10 +101,21 @@ export class AssetManager {
   }
 }
 
+/** One facade module entry as recorded in frontages.json. */
+export interface FrontageFileMeta {
+  file: string;
+  height: number;
+  /** Roof treatment: 'gable' | 'flat' | 'parapet' | 'mansard'. */
+  roof?: string;
+  /** Height of the eaves line (wall top) — roof geometry sits above it. */
+  eaves?: number;
+  storeys?: number;
+}
+
 /** Fetch the generated asset index + frontages manifest. */
 export async function loadIndex(baseUrl: string): Promise<{
   index: CategoryIndex;
-  families: { bay: string; width: number; files: { file: string; height: number }[] }[];
+  families: { bay: string; width: number; files: FrontageFileMeta[] }[];
 }> {
   const [indexRes, famRes] = await Promise.all([
     fetch(`${baseUrl}index.json`),
@@ -112,6 +123,6 @@ export async function loadIndex(baseUrl: string): Promise<{
   ]);
   if (!indexRes.ok) throw new Error(`index.json: ${indexRes.status}`);
   const index = (await indexRes.json()) as CategoryIndex;
-  const famJson = (await famRes.json()) as { families: { bay: string; width: number; files: { file: string; height: number }[] }[] };
+  const famJson = (await famRes.json()) as { families: { bay: string; width: number; files: FrontageFileMeta[] }[] };
   return { index, families: famJson.families ?? [] };
 }

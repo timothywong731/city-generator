@@ -223,7 +223,7 @@ async function regenerate(state: UiState): Promise<void> {
     .map(([id, n]) => `${id}:${n}`)
     .join(' ');
   setStatus(
-    `${result.stats.blocks} blocks · ${result.stats.parks} parks · ${result.stats.landmarks} landmarks · ${result.stats.placements} placements · ${ms} ms — ${themes}`
+    `${result.stats.blocks} blocks · ${result.stats.parks} parks · ${result.stats.landmarks} landmarks · ${result.stats.placements} placements · ${result.stats.actors} actors · ${ms} ms — ${themes}`
   );
   generating = false;
 }
@@ -240,6 +240,7 @@ function assetManager(): AssetManager {
 const clock = new THREE.Clock();
 function tick(): void {
   const dt = Math.min(clock.getDelta(), 0.1);
+  if (city) city.update(dt);
   if (flying) updateFly(dt);
   else orbit.update();
 
